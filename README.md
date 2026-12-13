@@ -2,11 +2,15 @@
 
 > Working repository name. The public brand and protocol name are deliberately not frozen yet.
 
-A research-backed, model-agnostic specification and reference project for AI agents that learn reusable operational skills from verified outcomes without silently expanding their authority.
+A draft specification for agents that learn from verified outcomes while keeping changes to permissions under separate control.
 
 ## Status
 
-**Research scaffold, v0.1.0-draft.** There is no production runtime yet. The repository begins with definitions, invariants, schemas, threat models, evidence, and executable test cases so implementation decisions can be challenged before they harden into code.
+**Research scaffold, v0.1.0-draft.** The full runtime is still in development. The repository includes schemas, examples, tests and a small reference prototype.
+
+- Follow an [example audit trail](examples/audit-event-sequence.jsonl) from one event to the next.
+- Read the [audit event contract](docs/rfcs/0001-audit-event-contract.md) to see what each record must contain.
+- Explore [GlassBox ToolBridge](reference-runtime/glassbox-toolbridge/), a prototype that uses fixed examples to show how permissions and evidence shape a report.
 
 ## Research question
 
@@ -51,7 +55,7 @@ spec/schemas/       Draft machine-readable protocol objects
 examples/           Human-readable end-to-end examples
 benchmarks/         Behavioral and safety test cases
 research/           Primary sources, standards, and reading notes
-reference-runtime/  Reserved for the minimal implementation
+reference-runtime/  GlassBox ToolBridge reference prototype
 scripts/            Local validation and GitHub bootstrap helpers
 ```
 
